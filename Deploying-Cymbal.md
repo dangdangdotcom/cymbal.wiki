@@ -148,11 +148,11 @@ passwd cymbal
      - application.yml
 ``` 
 
-## 配置信息
+## <a name="3">配置信息</a>
 
 参考文档：[Cymbal的配置]()
 
-## <a name="3">启动Cymbal</a>
+## <a name="4">启动Cymbal</a>
 
 ### 启动命令
 
