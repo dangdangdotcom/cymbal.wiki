@@ -1,8 +1,6 @@
-# Configuration of Cymbal
-
 Cymbal基于Spring-Boot开发，因此支持Spring-Boot所支持的一切配置方式，例如：
 
-1. 通过配置文件
+1. 通过配置文件s
     * `./application.yml`
     * `./config/application.yml`
 2. 通过启动命令
