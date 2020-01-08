@@ -1,5 +1,3 @@
-# Deploying cymbal
-
 * <a href="#1">准备工作</a>
 * <a href="#2">安装步骤</a>
 * <a href="#3">配置信息</a>
