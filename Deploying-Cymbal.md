@@ -163,4 +163,4 @@ java -jar cymbal.jar
 ```
 
 ## 高级监控方案
-参考文档：[Cymbal高级监控方案的部署及配置]()
+参考文档：[Cymbal高级监控方案的部署及配置](https://github.com/dangdangdotcom/cymbal/wiki/Deploying-monitor-service)
